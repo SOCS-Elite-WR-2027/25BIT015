@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d512b34] - 2026-12-22 11:55:23 IST
+
+- **Progression**: `0bc95d4` --> `d512b34`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `d512b34`
+- **Timestamp (IST)**: `2026-12-22 11:55:23 IST`
+- **Commit Message**: `feat(app): calendar year sync, FAB fix, local profile, countdowns`
+
+### Progression Summary
+Committed the whole Festivo Flutter app for the first time (89 files): five-tab shell, festival discovery/detail/planner/calendar screens, seed data, services, Android project and tests.
+Carried the 2026-12-22 fix pass: one shared Asia/Kolkata clock, year-accurate festival labels and countdowns, calendar month arrows that stay in step across December/January, and the Add Activity button cleared of the tab bar.
+Replaced "Guest Explorer" with a local editable profile (name, date of birth, gender, preferred language) stored on-device, plus 18 new tests — flutter analyze clean and 29/29 tests passing.
+Release APK and AAB were rebuilt, but the 262.8 MB of apk/*.apk and *.aab binaries were deliberately left untracked to keep the repository small.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/ contains only .gitkeep — no .log file exists for this session, so there is no keystroke record to compare against this commit.
+Root .gitignore keeps *.log out of the repository, so session logs stay local by design rather than by omission.
+The work behind this commit was driven through the agent's shell (git add/commit/push, flutter pub get, analyze, test and release builds) instead of being typed into a keylogger-tracked editor.
+No keystroke mismatch can therefore be reported; this entry records the absence of a log instead.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
