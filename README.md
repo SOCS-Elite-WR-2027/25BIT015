@@ -1,5 +1,7 @@
 # Festivo
 
+> **Student repository — Bathri Prasath TK — 25BIT015** (`SOCS-Elite-WR-2027/25BIT015`)
+
 **Explore Tamil Culture. Celebrate Every Tradition.**
 
 Festivo is a modern Tamil cultural and festival discovery mobile application built with **Flutter**, **Dart**, **Material 3**, **Riverpod**, **GoRouter**, **Supabase**, and **Flutter Local Notifications**.
